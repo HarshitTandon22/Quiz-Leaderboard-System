@@ -1,0 +1,29 @@
+{
+  "regNo" : "RA2311003011801",
+  "timestamp" : "2026-04-24 18:22:55",
+  "totalPolls" : 10,
+  "uniqueEventsProcessed" : 9,
+  "totalCombinedScore" : 1365,
+  "leaderboard" : [ {
+    "rank" : 1,
+    "participant" : "Diana",
+    "totalScore" : 470
+  }, {
+    "rank" : 2,
+    "participant" : "Ethan",
+    "totalScore" : 455
+  }, {
+    "rank" : 3,
+    "participant" : "Fiona",
+    "totalScore" : 440
+  } ],
+  "submissionResponse" : {
+    "submittedTotal" : 1365,
+    "expectedTotal" : 0,
+    "isCorrect" : false,
+    "isIdempotent" : false,
+    "message" : null,
+    "totalPollsMade" : 31,
+    "attemptCount" : 3
+  }
+}
